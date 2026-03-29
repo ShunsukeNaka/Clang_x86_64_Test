@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcc --version)",
+      "Bash(nasm --version)",
+      "Bash(make:*)",
+      "Bash(timeout 5 qemu-system-x86_64 -cdrom os.iso -m 256M -nographic -serial stdio)",
+      "Bash(timeout 5 qemu-system-x86_64 -cdrom os.iso -m 256M -nographic)",
+      "Bash(timeout 8 qemu-system-x86_64 -cdrom os.iso -m 256M -nographic -boot d)",
+      "Read(//usr/lib/grub/**)",
+      "Read(//usr/lib/grub/i386-pc/**)",
+      "Bash(grub-mkrescue --version)",
+      "Bash(dpkg -l grub-pc-bin grub-common)",
+      "Bash(xxd os.iso)",
+      "Bash(readelf -h kernel.elf)",
+      "Bash(readelf -S kernel.elf)",
+      "Bash(timeout 8 qemu-system-x86_64 -cdrom os.iso -m 256M -nographic -boot d -no-reboot)",
+      "Bash(dpkg -l ovmf)",
+      "Bash(dpkg -l grub-efi*)",
+      "Bash(objdump -d kernel.elf)",
+      "Bash(nm kernel.elf)"
+    ]
+  }
+}
